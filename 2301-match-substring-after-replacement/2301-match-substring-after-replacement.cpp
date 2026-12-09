@@ -13,8 +13,10 @@ public:
             for (int j = 0; j < n; j++) {
                 char c1 = s[i + j];
                 char c2 = sub[j];
-                if (c1 != c2 and !mp[c2].count(c1))
+                if (c1 != c2 and !mp[c2].count(c1)) {
                     ok = false;
+                    break;
+                }
             }
             if (ok)
                 return true;
