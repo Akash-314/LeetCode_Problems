@@ -570,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Akash-314/LeetCode_Problems/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/Akash-314/LeetCode_Problems/tree/master/0043-multiply-strings) |
 | [0204-count-primes](https://github.com/Akash-314/LeetCode_Problems/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/Akash-314/LeetCode_Problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Akash-314/LeetCode_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Akash-314/LeetCode_Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Akash-314/LeetCode_Problems/tree/master/0486-predict-the-winner) |
@@ -1037,4 +1038,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Akash-314/LeetCode_Problems/tree/master/0127-word-ladder) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Akash-314/LeetCode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
